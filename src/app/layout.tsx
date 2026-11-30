@@ -1,7 +1,9 @@
 import type { Metadata } from 'next';
 import './globals.css';
+import './enhance.css';
 import { RuntimeInstaller } from '@/components/RuntimeInstaller';
 import { UserCardHost } from '@/components/user/UserCardHost';
+import { Enhancer } from '@/components/chrome/Enhancer';
 import { loadSiteConfig } from '@/lib/wikit/config';
 
 export const metadata: Metadata = {
@@ -27,6 +29,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         {children}
         <RuntimeInstaller />
         <UserCardHost />
+        <Enhancer />
       </body>
     </html>
   );
